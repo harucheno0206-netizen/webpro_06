@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>世界遺産一覧</title>
+</head>
+<body>
+  <h2>世界遺産一覧</h2>
+  <p><a href="/heritage/create">追加</a></p>
+  <% if( data.length === 0 ) { %>
+    <p>データがありません</p>
+  <% } else { %>
+  <table border="1">
+    <tr><th>ID</th><th>UNESCO登録ID</th><th>名称</th><th>国名</th><th>種別</th><th>登録年</th><th>年間観光客数</th></tr>
+    <% for( let row of data ) { %>
+      <tr>
+        <td><%= row.id %></td>
+        <td><%= row.unescoId %></td>
+        <td><a href="/heritage/<%= row.id %>"><%= row.name %></a></td>
+        <td><%= row.country %></td>
+        <td><%= row.category %></td>
+        <td><%= row.year %></td>
+        <td><%= row.visitors %></td>
+      </tr>
+    <% } %>
+  </table>
+  <% } %>
+</body>
+</html>
