@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.title %></title>
+</head>
+<body>
+  <h2><%= data.title %>の詳細</h2>
+  <table border="1">
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>ID</td><td><%= data.id %></td></tr>
+    <tr><td>曲名</td><td><%= data.title %></td></tr>
+    <tr><td>作曲者</td><td><%= data.composer %></td></tr>
+    <tr><td>ボーカル</td><td><%= data.vocal %></td></tr>
+    <tr><td>URL</td><td>
+      <% if( data.url.indexOf("http") === 0 ) { %>
+        <a href="<%= data.url %>"><%= data.url %></a>
+      <% } else { %>
+        <%= data.url %>
+      <% } %>
+    </td></tr>
+    <tr><td>公開日</td><td><%= data.published %></td></tr>
+    <tr><td>再生数</td><td><%= data.views %></td></tr>
+  </table>
+  <p>
+    <a href="/vocaloid/edit/<%= data.id %>">編集</a>
+    <a href="/vocaloid/delete/<%= data.id %>">削除</a>
+  </p>
+  <a href="/vocaloid">楽曲一覧に戻る</a>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.title %>の編集</title>
+</head>
+<body>
+  <h2><%= data.title %>の編集</h2>
+  <form action="/vocaloid/update/<%= data.id %>" method="POST">
+    <table border="1">
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>曲名</td><td><input type="text" name="title" value="<%= data.title %>" required></td></tr>
+      <tr><td>作曲者（複数は , 区切り）</td><td><input type="text" name="composer" value="<%= data.composer %>" required></td></tr>
+      <tr><td>ボーカル（複数は , 区切り）</td><td><input type="text" name="vocal" value="<%= data.vocal %>" required></td></tr>
+      <tr><td>URL</td><td><input type="url" name="url" value="<%= data.url %>" required></td></tr>
+      <tr><td>公開日</td><td><input type="date" name="published" value="<%= data.published %>" required></td></tr>
+      <tr><td>再生数</td><td><input type="number" name="views" min="0" step="1" value="<%= data.views %>" required></td></tr>
+    </table>
+    <input type="submit" value="更新">
+  </form>
+  <a href="/vocaloid/<%= data.id %>">キャンセル</a>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>ボカロ楽曲の追加</title>
+</head>
+<body>
+  <h2>ボカロ楽曲の追加</h2>
+  <form action="/vocaloid" method="POST">
+    <table border="1">
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>曲名</td><td><input type="text" name="title" required></td></tr>
+      <tr><td>作曲者（複数は , 区切り）</td><td><input type="text" name="composer" required></td></tr>
+      <tr><td>ボーカル（複数は , 区切り）</td><td><input type="text" name="vocal" required></td></tr>
+      <tr><td>URL</td><td><input type="url" name="url" required></td></tr>
+      <tr><td>公開日</td><td><input type="date" name="published" required></td></tr>
+      <tr><td>再生数</td><td><input type="number" name="views" min="0" step="1" required></td></tr>
+    </table>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/vocaloid">キャンセル</a>
+</body>
+</html>
