@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の詳細</h2>
+  <table border="1">
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>ID</td><td><%= data.id %></td></tr>
+    <tr><td>登録番号</td><td><%= data.regNo %></td></tr>
+    <tr><td>名称</td><td><%= data.name %></td></tr>
+    <tr><td>国</td><td><%= data.countries %></td></tr>
+    <tr><td>分野</td><td><%= data.domains.join(" / ") %></td></tr>
+    <tr><td>登録年</td><td><%= data.year %></td></tr>
+  </table>
+  <p>
+    <a href="/intangible/edit/<%= data.id %>">編集</a>
+    <a href="/intangible/delete/<%= data.id %>">削除</a>
+  </p>
+  <a href="/intangible">無形文化遺産一覧に戻る</a>
+</body>
+</html>

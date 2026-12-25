@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>無形文化遺産一覧</title>
+</head>
+<body>
+  <h2>無形文化遺産一覧</h2>
+  <p><a href="/intangible/create">追加</a></p>
+  <% if( data.length === 0 ) { %>
+    <p>データがありません</p>
+  <% } else { %>
+  <table border="1">
+    <tr><th>ID</th><th>登録番号</th><th>名称</th><th>国</th><th>分野</th><th>登録年</th></tr>
+    <% for( let row of data ) { %>
+      <tr>
+        <td><%= row.id %></td>
+        <td><%= row.regNo %></td>
+        <td><a href="/intangible/<%= row.id %>"><%= row.name %></a></td>
+        <td><%= row.countries %></td>
+        <td><%= row.domains.join(" / ") %></td>
+        <td><%= row.year %></td>
+      </tr>
+    <% } %>
+  </table>
+  <% } %>
+</body>
+</html>

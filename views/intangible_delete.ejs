@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>削除の確認</title>
+</head>
+<body>
+  <h2>削除の確認</h2>
+  <p>「<%= data.name %>」を本当に削除しますか？</p>
+  <form action="/intangible/delete/<%= data.id %>" method="POST">
+    <input type="submit" value="削除する">
+  </form>
+  <a href="/intangible/<%= data.id %>">キャンセル</a>
+</body>
+</html>
