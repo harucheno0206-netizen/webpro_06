@@ -8,16 +8,16 @@ app.use(express.urlencoded({ extended: true }));
 
 // データベースの代わりに変数を使う
 let vocaloid = [
-  { id: 1, title: "千本桜", composer: "黒うさP", vocal: "初音ミク", url: "https://youtube.com", published: "2014-12-02", views: 89000000 },
-  { id: 2, title: "アンノウン・マザーグース", composer: "wowaka", vocal: "初音ミク", url: "https://youtu.be", published: "2017-08-22", views: 45000000 },
-  { id: 3, title: "初音ミクの消失", composer: "cosMo＠暴走P", vocal: "初音ミク", url: "https://youtu.be", published: "2018-04-08", views: 25000000 },
-  { id: 4, title: "劣等上等", composer: "Giga", vocal: "鏡音リン,鏡音レン", url: "https://youtu.be", published: "2018-07-13", views: 71000000 },
-  { id: 5, title: "グッバイ宣言", composer: "Chinozo", vocal: "flower", url: "https://youtu.be", published: "2020-04-13", views: 140000000 },
-  { id: 6, title: "脳漿炸裂ガール", composer: "れるりり", vocal: "初音ミク,GUMI", url: "https://youtu.be", published: "2012-10-19", views: 65000000 },
-  { id: 7, title: "少女A", composer: "椎名もた", vocal: "鏡音リン", url: "https://youtu.be", published: "2013-10-17", views: 238000000 },
-  { id: 8, title: "シャルル", composer: "バルーン", vocal: "flower", url: "https://youtu.be", published: "2016-10-12", views: 55000000 },
-  { id: 9, title: "少女レイ", composer: "みきとP", vocal: "初音ミク", url: "https://youtu.be", published: "2018-07-18", views: 65000000 },
-  { id: 10, title: "きゅうくらりん", composer: "いよわ", vocal: "可不", url: "https://youtu.be", published: "2021-08-29", views: 110000000 }
+  { id: 1, title: "千本桜", composer: "黒うさP", vocal: "初音ミク", url: "https://youtu.be/shs0rAiwsGQ?si=4NyjsjcUH6Oe9s11", published: "2014-12-02", views: 89000000 },
+  { id: 2, title: "アンノウン・マザーグース", composer: "wowaka", vocal: "初音ミク", url: "https://youtu.be/P_CSdxSGfaA?si=exKpeGncIbIyeAQA", published: "2017-08-22", views: 45000000 },
+  { id: 3, title: "初音ミクの消失", composer: "cosMo＠暴走P", vocal: "初音ミク", url: "https://youtu.be/VWVtIg5cdDU?si=uHx1fc0QsAXsgAhx", published: "2018-04-08", views: 25000000 },
+  { id: 4, title: "劣等上等", composer: "Giga", vocal: "鏡音リン,鏡音レン", url: "https://youtu.be/oEkGC2HV7rc?si=DAt_bwh88sVEqeKF", published: "2018-07-13", views: 71000000 },
+  { id: 5, title: "グッバイ宣言", composer: "Chinozo", vocal: "flower", url: "https://youtu.be/dHXC_ahjtEE?si=kkILkT13J0-FJ54R", published: "2020-04-13", views: 140000000 },
+  { id: 6, title: "脳漿炸裂ガール", composer: "れるりり", vocal: "初音ミク,GUMI", url: "https://youtu.be/Ey_NHZNYTeE?si=S_Vlsn_OV6iNEiNu", published: "2012-10-19", views: 65000000 },
+  { id: 7, title: "少女A", composer: "椎名もた", vocal: "鏡音リン", url: "https://youtu.be/AqI97zHMoQw?si=Nb4R5vM43S1McD0n", published: "2013-10-17", views: 238000000 },
+  { id: 8, title: "シャルル", composer: "バルーン", vocal: "flower", url: "https://youtu.be/TA5OFS_xX0c?si=VKINRjVRr8ZdnZ4Z", published: "2016-10-12", views: 55000000 },
+  { id: 9, title: "少女レイ", composer: "みきとP", vocal: "初音ミク", url: "https://youtu.be/JW3N-HvU0MA?si=ya57t1sKIpy7KSS0", published: "2018-07-18", views: 65000000 },
+  { id: 10, title: "きゅうくらりん", composer: "いよわ", vocal: "可不", url: "https://youtu.be/2b1IexhKPz4?si=2oe3hVKrsYvcKk2b", published: "2021-08-29", views: 110000000 }
 ];
 let vocaloidNextId = 11;
 
